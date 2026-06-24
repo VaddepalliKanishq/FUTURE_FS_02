@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f0f2f8;
+  font-family: 'Inter', sans-serif;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+/* Helper styles */
+.lead-row {
+  transition: all 0.15s ease;
+}
+
+.lead-row:hover {
+  background: #f8faff !important;
+  transform: translateX(2px);
+}
+
+.pill-btn {
+  transition: all 0.15s ease;
+}
+
+.pill-btn:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+select:focus, input:focus {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.1);
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    transform: translate(-50%, 16px);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
